@@ -1,0 +1,28 @@
+project_id = "general-reminder-system"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "com.reminder.general://auth-callback"
+additional_redirect_urls = ["com.reminder.general://auth-callback"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+
+[functions.device-pair-init]
+verify_jwt = false
+
+[functions.device-pair-complete]
+verify_jwt = false
+
+[functions.device-token-refresh]
+verify_jwt = false

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ระบบแจ้งเตือนทั่วไป</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">วันนี้</string>
+    <string name="nav_reminders">รายการเตือน</string>
+    <string name="nav_templates">เทมเพลต</string>
+    <string name="nav_history">ประวัติ</string>
+    <string name="nav_settings">ตั้งค่า</string>
+
+    <!-- Sync Status -->
+    <string name="sync_syncing">กำลังซิงก์</string>
+    <string name="sync_synced">ซิงก์แล้ว</string>
+    <string name="sync_offline">ออฟไลน์</string>
+    <string name="sync_failed">ซิงก์ล้มเหลว</string>
+    <string name="btn_sync_now">ซิงก์ข้อมูลทันที</string>
+
+    <!-- Actions -->
+    <string name="action_snooze">เลื่อน +10 นาที</string>
+    <string name="action_completed">เสร็จสิ้น</string>
+    <string name="action_dismiss">ปิดแจ้งเตือน</string>
+    <string name="action_dismiss_today">ปิดของวันนี้ทั้งหมด</string>
+    <string name="badge_late">ย้อนหลัง</string>
+
+    <!-- CRUD & Templates -->
+    <string name="btn_add_reminder">เพิ่มการแจ้งเตือน</string>
+    <string name="btn_save">บันทึก</string>
+    <string name="btn_cancel">ยกเลิก</string>
+    <string name="btn_delete">ลบ</string>
+    <string name="btn_duplicate">ทำซ้ำ</string>
+    <string name="label_title">หัวข้อการแจ้งเตือน</string>
+    <string name="label_description">รายละเอียด</string>
+    <string name="label_template">รูปแบบ (เทมเพลต)</string>
+    <string name="label_times">เวลาแจ้งเตือน (24 ชั่วโมง)</string>
+    <string name="label_frequency">ความถี่</string>
+    <string name="label_start_date">วันที่เริ่ม (วว/ดด/ปปปป)</string>
+    <string name="label_end_date">วันที่สิ้นสุด (ไม่บังคับ)</string>
+    <string name="label_completion_tracking">ติดตามสถานะเสร็จสิ้น</string>
+    <string name="label_repeat_notification">แจ้งเตือนซ้ำอัตโนมัติ</string>
+    <string name="label_repeat_interval">ระยะห่างแจ้งเตือนซ้ำ (นาที)</string>
+    <string name="label_repeat_max_count">จำนวนครั้งสูงสุด</string>
+
+    <!-- Auth & ESP32 Pairing -->
+    <string name="btn_sign_in_google">เข้าสู่ระบบด้วย Google</string>
+    <string name="btn_sign_out">ออกจากระบบ</string>
+    <string name="btn_pair_esp32">จับคู่จอ ESP32 ผ่านบลูทูธ</string>
+    <string name="btn_unpair_esp32">ยกเลิกการจับคู่จอ ESP32</string>
+    <string name="label_language">ภาษา</string>
+    <string name="lang_thai">ไทย</string>
+    <string name="lang_english">English (อังกฤษ)</string>
+</resources>

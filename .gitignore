@@ -1,0 +1,29 @@
+# Android / Gradle / Kotlin
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/test-run.log
+*.apk
+*.aab
+
+# PlatformIO / ESP32
+firmware-esp32/.pio/
+firmware-esp32/.vscode/
+
+# Supabase local secrets
+supabase/.branches/
+supabase/.temp/
+.env
+.env.*
+
+# OS / Python
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local Android build tools
+.android-build-tools/
